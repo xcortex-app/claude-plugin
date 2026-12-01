@@ -18,8 +18,9 @@ a dashboard or account change, a token to rotate, a decision, a follow-up for ne
 Several related steps become one project with its steps in order. Nothing is filed for work Claude can finish itself, and
 no secrets ever go into a task.
 
-**It works your list.** Say "look into the bugs" or "work through the backlog while I'm away": Claude reads the open items
-in your project's list in your order, skips what you've parked ("[not yet]", "on hold"), fixes and verifies each one,
+**It works your list.** Say "look into the bugs" or "work through the list while I'm away": Claude takes the items you've
+**scheduled** — dated today or earlier — in your order; the backlog and future days wait, exactly as in your planner
+(drag a ticket onto today to hand it over, or just name it). It fixes and verifies each one,
 closes it with a note, records progress on what it couldn't finish, and files anything new it finds as a ticket — with the
 problem, where, the plan and how to tell it's done. It asks once which XCortex project belongs to the repo, then remembers.
 
@@ -59,6 +60,9 @@ on its own.
 - **Skill `xcortex-worklist`**: work through the project's list — pick up, skip what's parked, fix, verify, close with a
   note, hand back the human steps; safe when you're away (nothing outward-facing without your say-so).
 - **Skill `today`** (`/xcortex:today`): a short summary of your day.
+- **One small hook**: when a turn changed files but never touched XCortex, Claude gets one short reminder before it
+  finishes — close the ticket the work resolved, log what now works, hand you your part — and otherwise ends quietly.
+  It reads nothing but the hook events (no transcripts, no network) and keeps two tiny markers in your temp folder.
 
 XCortex is also on the phone and the web, works with Claude, ChatGPT, Gemini and Grok, and is available in English,
 Swedish, Spanish and French. [How other assistants connect](https://xcortex.com/connect) ·

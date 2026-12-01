@@ -85,12 +85,15 @@ nobody has to act on (unless the user asks for a ticket).
 
 ## Log what you finished
 
-When a meaningful piece of work is **done and verified** — a bug fixed, a feature shipped, a report drafted, a booking
-made, an investigation concluded — record it. One entry per finished piece of work, not per step; skip trivia (a typo, a
-reformat, a question answered).
+When work is **done and verified**, first close what it resolves (below) — always. Then, if nothing in XCortex covered it,
+log it when it's something the user would mention in a stand-up: **something now works or exists that didn't** — a bug
+fixed (however small the diff), a feature shipped, a deploy, a report drafted, a booking made, an investigation concluded.
+Skip trivia — changes that don't alter what anything does: a typo, formatting, a rename for taste, answering a question.
+One entry per finished piece of work, not per step.
 
 - **If it resolves a task already in XCortex** (`list` with a short `query`, or a project's steps with `under`): `complete`
-  that task with the note below. Don't add a second one.
+  that task with the note below — **whatever the size of the change** (a one-line fix still closes the user's ticket; an
+  open ticket for finished work is always wrong). Don't add a second one. Check this every time you finish something.
 - **Otherwise** `add` it dated `today` (under the matching project if there is one, found the same way), then `complete`
   it with the note — so it lands in the user's Done for today.
 - **Title:** the outcome in past tense, as the user would say it: "Fixed: notes lost on a bad connection",
