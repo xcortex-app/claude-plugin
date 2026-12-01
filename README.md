@@ -51,7 +51,7 @@ on its own.
 
 ## What's inside
 
-- **The XCortex connector** (`https://xcortex.com/mcp`, OAuth): add, list, get, complete, edit, move, agenda, goals,
+- **The XCortex connector** (`https://xcortex.com/mcp/connect`, OAuth): add, list, get, complete, edit, move, agenda, goals,
   ask_xcortex (anything else, in plain words) and undo — every change can be undone.
 - **Skill `xcortex-handoff`**: when and how to file the human's steps (one task per action, dated, with the exact steps,
   undo and verification; never secrets), to ticket work for later, and to log finished work — each in a fixed,

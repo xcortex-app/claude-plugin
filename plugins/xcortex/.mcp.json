@@ -2,7 +2,7 @@
   "mcpServers": {
     "xcortex": {
       "type": "http",
-      "url": "https://xcortex.com/mcp"
+      "url": "https://xcortex.com/mcp/connect"
     }
   }
 }
