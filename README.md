@@ -24,6 +24,10 @@ no secrets ever go into a task.
 closes it with a note, records progress on what it couldn't finish, and files anything new it finds as a ticket — with the
 problem, where, the plan and how to tell it's done. It asks once which XCortex project belongs to the repo, then remembers.
 
+**In the right list.** XCortex keeps your Work and Personal lists apart. The first time Claude files something for a
+project, it asks in plain words — "Which of your XCortex lists should this go in — Work or Personal? (Looks like Work.)" —
+and remembers, so a work repo's tasks show up in your Work day.
+
 **No tagging.** Claude works out which items are its own and which are yours (a call, a payment, a decision, anything
 needing your login) — and asks once about the unclear ones. Your answer is written on the ticket as a `For: you` /
 `For: Claude` line, so no session, machine or agent asks again, and you can see and change it in the app. When a ticket needs

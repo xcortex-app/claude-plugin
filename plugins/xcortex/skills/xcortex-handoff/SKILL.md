@@ -25,8 +25,16 @@ work (or not to file tasks), stop doing that one for the rest of the session.
   folder's CLAUDE.md for a line like `XCortex project: <title>`; else `list` with a `query` of its name; if there's no
   clear match, ask once ("file these under which XCortex project — or shall I create '<name>'?"). Then remember it (your
   memory, or suggest adding the `XCortex project:` line to CLAUDE.md) so you never ask again.
+- **The work's list** — XCortex keeps separate lists (it calls them contexts): every account has **Work** and **Personal**,
+  and people add their own. A work repo's tasks belong in Work, not wherever the app was last left. When you set up the
+  project (above), also settle its list, in plain words with the user's real list names (`agenda` returns them as
+  `lists`) and your best guess from what the work is: "Which of your XCortex lists should this go in — **Work** or
+  **Personal**? (Looks like Work.)" Don't say "context" unless the user does. Create the project with `context: <list>`
+  (its steps — tickets, done-logs, questions — follow it), and remember it with the project:
+  `XCortex project: <title> · list: <name>`.
 - **The user's own to-dos** (handoffs: commands, dashboards, decisions) go at the top level of their list — or under a
-  personal project they name — not into the work's project, so they show up in their day.
+  personal project they name — not into the work's project, so they show up in their day. **Pass the work's list** as
+  `context` on every handoff, so a Work repo's handoffs land in their Work day.
 
 ## When to file a task
 
