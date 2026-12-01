@@ -1,0 +1,23 @@
+{
+  "name": "xcortex",
+  "description": "XCortex for Claude: one list for you and your AI agent.",
+  "owner": {
+    "name": "XCortex",
+    "url": "https://xcortex.com"
+  },
+  "plugins": [
+    {
+      "name": "xcortex",
+      "source": "./plugins/xcortex",
+      "description": "Your AI's to-do list with you: Claude hands you only the steps that need you (exact steps, undo, \"ask Claude to verify\"), works through your XCortex list, files tickets for what waits and logs what got done \u2014 for code, documents, research or admin.",
+      "category": "productivity",
+      "tags": [
+        "tasks",
+        "planner",
+        "to-do",
+        "mcp",
+        "productivity"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "xcortex",
+  "displayName": "XCortex",
+  "version": "1.0.0",
+  "description": "Your AI's to-do list with you: Claude hands you only the steps that need you (exact steps, undo, \"ask Claude to verify\"), works through your XCortex list, files tickets for what waits and logs what got done \u2014 for code, documents, research or admin.",
+  "author": {
+    "name": "XCortex",
+    "url": "https://xcortex.com"
+  },
+  "homepage": "https://xcortex.com/connect",
+  "license": "MIT",
+  "keywords": [
+    "tasks",
+    "planner",
+    "to-do",
+    "mcp",
+    "productivity",
+    "handoff"
+  ],
+  "privacyPolicyUrl": "https://xcortex.com/privacy",
+  "repository": "https://github.com/xcortex-app/claude-plugin"
+}

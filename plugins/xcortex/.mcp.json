@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xcortex": {
+      "type": "http",
+      "url": "https://xcortex.com/mcp"
+    }
+  }
+}
