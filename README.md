@@ -54,6 +54,10 @@ Then run `/mcp`, choose **plugin:xcortex:xcortex** and **Authenticate** — a br
 (a free account works; new accounts start with a Pro trial). That's it: from now on Claude files your part of the work
 on its own.
 
+Already connected XCortex to Claude Code by hand (`claude mcp add … xcortex`)? Remove that connection
+(`claude mcp remove xcortex`, with the same `-s` scope you added it with) — Claude Code merges connections to the same
+address and keeps the hand-made one, so the plugin's would otherwise sit unused.
+
 ## What's inside
 
 - **The XCortex connector** (`https://xcortex.com/mcp/connect`, OAuth): add, list, get, complete, edit, move, agenda, goals,

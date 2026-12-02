@@ -49,7 +49,8 @@ XCortex's own meaning of a date decides, the same way the user's day view does �
 - **Dated today or earlier → now.** These are the queue.
 - **Dated in the future → not yet.** Leave it until its day.
 - **Undated (the backlog) → not yet.** The backlog is the "not scheduled" pool, not a to-do for you.
-- **Cancelled → never;** in progress → someone's on it (leave it unless it's `For: Claude`).
+- **In progress → now,** whatever its date: it's the active work, for whoever works the list — take it if it's yours
+  (section 2). **Cancelled → never.**
 - **Named by the user** ("do the export one") → in scope whatever its date: naming it hands it over.
 - Plain words in the title or notes still count as a fallback ("hold off until launch", "waiting for Anna") — read the
   meaning, not a fixed token.
