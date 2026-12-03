@@ -45,12 +45,24 @@ Ask "what's on my plate?" (or `/xcortex:today`) for your day: overdue first, the
 
 ## Install
 
+<!-- full -->
 In Claude Code:
 
 ```
 /plugin marketplace add xcortex-app/claude-plugin
 /plugin install xcortex@xcortex
 ```
+<!-- /full -->
+<!-- directory
+In Claude Code, run `/plugin`, open **Discover** and install **XCortex**.
+
+XCortex's own marketplace has the same plugin with one addition, a small reminder hook that nudges Claude to log
+finished work and close the ticket it resolved:
+
+```
+/plugin install xcortex --marketplace xcortex-app/claude-plugin
+```
+-->
 
 Then run `/mcp`, choose **plugin:xcortex:xcortex** and **Authenticate** — a browser window signs you in to XCortex
 (a free account works; new accounts start with a Pro trial). That's it: from now on Claude files your part of the work
@@ -70,17 +82,25 @@ address and keeps the hand-made one, so the plugin's would otherwise sit unused.
 - **Skill `xcortex-worklist`**: work through the project's list — pick up, skip what's parked, fix, verify, close with a
   note, hand back the human steps; safe when you're away (nothing outward-facing without your say-so).
 - **Skill `today`** (`/xcortex:today`): a short summary of your day.
+<!-- full -->
 - **One small hook**: when a turn changed files but never touched XCortex, Claude gets one short reminder before it
   finishes — close the ticket the work resolved, log what now works, hand you your part — and otherwise ends quietly.
   It reads nothing but the hook events (no transcripts, no network) and keeps two tiny markers in your temp folder.
+<!-- /full -->
 
 ## What it runs and sends
 
 - **Network:** only the XCortex connector above, and only when Claude calls one of its tools. Your tasks are stored by
   XCortex under its [privacy policy](https://xcortex.com/privacy); nothing else is sent anywhere.
+<!-- full -->
 - **On your machine:** the hook script `scripts/xcortex-nudge.sh` (plain POSIX sh, readable in this folder). It reads the
   session id from the hook event and creates or deletes empty marker files in `$TMPDIR/xcortex-plugin-<session>/`. It
   makes no network calls, reads no files, and changes no settings or permissions.
+<!-- /full -->
+<!-- directory
+- **On your machine:** nothing runs: the plugin is the connector and three skills (plain text instructions), with no
+  hooks or scripts.
+-->
 
 XCortex is also on the phone and the web, works with Claude, ChatGPT, Gemini and Grok, and is available in English,
 Swedish, Spanish and French. [How other assistants connect](https://xcortex.com/connect) ·

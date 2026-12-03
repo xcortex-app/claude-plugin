@@ -76,6 +76,13 @@ XCortex is also on the phone and the web, works with Claude, ChatGPT, Gemini and
 Swedish, Spanish and French. [How other assistants connect](https://xcortex.com/connect) ·
 [Privacy](https://xcortex.com/privacy) · [Terms](https://xcortex.com/terms)
 
+## Two folders
+
+- `plugins/xcortex` — what `/plugin install xcortex@xcortex` installs: the connector, the skills and the reminder hook.
+- `directory/xcortex` — the copy listed in the Claude plugin directory: the same connector and skills, without the hook
+  (the directory takes hooks and scripts only from verified organizations). Built from the first by `build-directory.sh`;
+  never edit it by hand.
+
 ## License
 
 MIT
